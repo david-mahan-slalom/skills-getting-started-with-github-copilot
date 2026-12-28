@@ -74,26 +74,26 @@ section h3 {
   margin-bottom: 8px;
 }
 
-.participants {
+.participant {
   margin-top: 14px;
   padding: 12px 14px;
   border-radius: 4px;
   background-color: #eef2ff;
 }
 
-.participants h5 {
+.participant h5 {
   margin-bottom: 6px;
   color: #1a237e;
   font-size: 0.95rem;
 }
 
-.participants ul {
+.participant ul {
   padding-left: 0;
   color: #444;
   list-style: none;
 }
 
-.participants li {
+.participant li {
   display: flex;
   align-items: center;
   justify-content: space-between;
